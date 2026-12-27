@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy &amp; App Guide — Financial Tracker</title>
+  <meta name="description" content="Official Privacy Policy, Permissions Disclosure, Data Safety Summary, and Feature Guide for Financial Tracker (Android) — a 100% local, offline-first personal finance app." />
+  <style>
+    :root {
+      --bg: #0b1020;
+      --surface: #121a30;
+      --surface-alt: #18223d;
+      --border: rgba(148, 163, 184, 0.18);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --primary: #818cf8;
+      --primary-soft: rgba(99, 102, 241, 0.16);
+      --green: #34d399;
+      --green-soft: rgba(16, 185, 129, 0.14);
+      --amber: #fbbf24;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+      --radius: 18px;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --surface-alt: #f1f5f9;
+        --border: rgba(15, 23, 42, 0.1);
+        --text: #0f172a;
+        --muted: #475569;
+        --primary: #4f46e5;
+        --primary-soft: rgba(79, 70, 229, 0.1);
+        --green: #059669;
+        --green-soft: rgba(5, 150, 105, 0.1);
+        --amber: #d97706;
+        --amber-soft: rgba(217, 119, 6, 0.12);
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 24px 18px 64px;
+    }
+    header.hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+    .logo {
+      width: 78px;
+      height: 78px;
+      border-radius: 20px;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+    }
+    .hero-body { flex: 1; min-width: 240px; }
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.55rem, 3.2vw, 2.2rem);
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; }
+    .badge {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+    .badge.green { background: var(--green-soft); color: var(--green); }
+    nav.toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+    nav.toc a {
+      text-decoration: none;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: border-color 0.15s ease;
+    }
+    nav.toc a:hover { border-color: var(--primary); color: var(--primary); }
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.32rem;
+      letter-spacing: -0.01em;
+    }
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 1.04rem;
+    }
+    p { margin: 0 0 12px; color: var(--muted); }
+    p strong, li strong { color: var(--text); }
+    ul { margin: 0 0 12px; padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 6px; }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin-top: 12px;
+    }
+    .mini-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 15px;
+    }
+    .mini-box h4 {
+      margin: 0 0 6px;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+    .mini-box p { margin: 0; font-size: 0.88rem; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.9rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 11px 10px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th { color: var(--text); font-weight: 700; background: var(--surface-alt); }
+    td { color: var(--muted); }
+    .status {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+      text-transform: uppercase;
+    }
+    .status.opt { background: var(--primary-soft); color: var(--primary); }
+    .status.no { background: var(--green-soft); color: var(--green); }
+    .status.act { background: var(--amber-soft); color: var(--amber); }
+
+    .shot-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+      margin-top: 14px;
+    }
+    figure.shot {
+      margin: 0;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    figure.shot img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      background: #0b1020;
+    }
+    figure.shot figcaption {
+      padding: 14px 16px;
+    }
+    figure.shot figcaption strong {
+      display: block;
+      font-size: 0.96rem;
+      margin-bottom: 4px;
+      color: var(--text);
+    }
+    figure.shot figcaption span {
+      display: block;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .callout {
+      background: var(--green-soft);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      border-radius: 14px;
+      padding: 14px 16px;
+      color: var(--text);
+      font-size: 0.92rem;
+      margin-top: 12px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.84rem;
+      margin-top: 28px;
+    }
+    code {
+      background: var(--surface-alt);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.86em;
+      color: var(--text);
+    }
+    @media (max-width: 600px) {
+      header.hero { padding: 20px; }
+      section.card { padding: 18px; }
+      table { font-size: 0.82rem; }
+      th, td { padding: 9px 7px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <img src="assets/logo.jpg" alt="Financial Tracker App Logo" class="logo" />
+      <div class="hero-body">
+        <h1>Financial Tracker — Privacy Policy</h1>
+        <p class="subtitle">
+          100% local, offline-first personal finance tracker for Android. Last updated: <strong>December 27, 2026</strong> (App v2.40).
+        </p>
+        <div class="badges">
+          <span class="badge green">100% On-Device SQLite</span>
+          <span class="badge green">Zero Ads</span>
+          <span class="badge green">No Analytics / Tracking</span>
+          <span class="badge green">No SMS Permissions</span>
+          <span class="badge">Optional Drive Backup</span>
+        </div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Page sections">
+      <a href="#promise">Privacy Promise</a>
+      <a href="#screenshots">App Walkthrough</a>
+      <a href="#data">Data Storage &amp; AI</a>
+      <a href="#permissions">Permissions</a>
+      <a href="#deletion">Data Deletion</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="card" id="promise">
+      <h2>1. Our Privacy Promise</h2>
+      <p>
+        <strong>Financial Tracker</strong> is designed from the ground up as a <strong>privacy-first, offline-first</strong> application.
+        We do <strong>not</strong> operate any backend server, we do <strong>not</strong> require creating an account with us,
+        and we do <strong>not</strong> collect, rent, sell, or share your personal or financial information with anyone.
+      </p>
+      <div class="grid-2">
+        <div class="mini-box">
+          <h4>What stays strictly on your phone</h4>
+          <p>All transactions, budgets, credit card statements, Net Worth assets &amp; loans, savings goals, lending/Udhar records, split expense groups, and AI category memory are stored locally in your device's SQLite database.</p>
+        </div>
+        <div class="mini-box">
+          <h4>What we never collect or include</h4>
+          <p>No developer servers, no third-party ad SDKs, no behavioral analytics, no crash-upload trackers, no location tracking, no contacts access, and no SMS inbox permissions (<code>READ_SMS</code> / <code>RECEIVE_SMS</code>).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="screenshots">
+      <h2>2. App Walkthrough &amp; Feature Guide (Screenshots)</h2>
+      <p>
+        Preview images below use sample/demo data to show how Financial Tracker works while keeping all real user records completely private on-device.
+      </p>
+
+      <div class="shot-grid">
+        <figure class="shot">
+          <img src="assets/home-dashboard.jpg" alt="Financial Tracker Home Dashboard preview" loading="lazy" />
+          <figcaption>
+            <strong>Home Dashboard &amp; Quick Overview</strong>
+            <span>Live Net Balance, animated Income / Expense / Savings totals, Period Spending, Safe-to-Spend daily budget bar, No-Spend Days &amp; Under-Budget Streak badges, Savings Goals, Upcoming Bills, and Net Worth launcher.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <img src="assets/transactions.jpg" alt="Financial Tracker Transactions Screen preview" loading="lazy" />
+          <figcaption>
+            <strong>Fast Transactions, Filters &amp; Bulk Edit</strong>
+            <span>Compact high-density list with collapsible inline search, date presets (Today, This Week, This Month, Last Month, Custom), Main / All (+CC) / CC Only scope filter, 1-tap Clear Filter pill, and bulk delete / bulk category editing.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <img src="assets/analytics.jpg" alt="Financial Tracker Analytics & Reports preview" loading="lazy" />
+          <figcaption>
+            <strong>Analytics, Insights &amp; Offline Smart AI</strong>
+            <span>Category breakdown charts, monthly comparisons, Top Places You Spend, Weekday vs Weekend pattern, End-of-Month spend forecast, unusual spend/duplicate alerts, Ask Your Money (offline Q&amp;A), and filtered CSV / PDF report downloads.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <img src="assets/automation.jpg" alt="Financial Tracker Automation & Settings preview" loading="lazy" />
+          <figcaption>
+            <strong>Optional Automation &amp; Privacy Controls</strong>
+            <span>Optional bank notification alert parsing, duplicate protection, credit card separate tracking (CC Only / Main / Both), AI Category Memory Manager, Biometric Lock (Fingerprint / Device PIN), and local or Google Drive backups.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <img src="assets/csv-import.jpg" alt="Financial Tracker CSV Import preview" loading="lazy" />
+          <figcaption>
+            <strong>CSV Import &amp; Reusable Templates</strong>
+            <span>Import bank or wallet statements completely offline using saved column-mapping templates — no internet required and full control over every imported row.</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <h3>Additional Included Features</h3>
+      <ul>
+        <li><strong>Net Worth &amp; Investment Portfolio Tracker:</strong> Track Mutual Funds/SIPs, Gold/ETFs, Stocks, FD/RD, EPF/PPF/NPS, Property, Bank/Cash, and Loans/EMIs with monthly snapshot history and allocation bars.</li>
+        <li><strong>Emergency Fund Runway Meter:</strong> Estimates how many months of average expenses your liquid savings (Bank/Cash + FD/RD) can cover.</li>
+        <li><strong>Unified Next 30 Days Cash-Flow Timeline:</strong> Combines upcoming recurring bills, SIPs, EMIs, and credit card due dates into one chronological view, plus auto-detection of repeated subscriptions.</li>
+        <li><strong>Split Expense Groups &amp; Lending (Udhar) Ledger:</strong> Track group splits (with custom payer, equal/custom shares, edit support, PDF &amp; WhatsApp-ready text summaries) and person-wise Udhar balances.</li>
+        <li><strong>UPI / UPI Lite Receipt Share Sheet:</strong> Share payment receipt text or screenshots from Paytm, PhonePe, or Google Pay directly to Financial Tracker to pre-fill an expense using on-device OCR.</li>
+        <li><strong>Home Screen Widget &amp; App Icon Shortcuts:</strong> View Today's Spend, Monthly Balance, and Next Bill without opening the app, or jump directly to +Expense, +Income, Global Search, or Split Bill.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="data">
+      <h2>3. How Data Is Processed (Optional Services &amp; On-Device AI)</h2>
+      <ul>
+        <li><strong>On-Device SQLite Database:</strong> Core expense tracking, budgets, Net Worth, lending, split groups, analytics, PDF/CSV exports, and backups run strictly on your device.</li>
+        <li><strong>100% On-Device Smart AI:</strong> Self-learning merchant-to-category memory, month-end spend forecasting, anomaly/duplicate alerts, and the <em>Ask Your Money</em> Q&amp;A feature execute locally using SQLite queries and deterministic rules. No prompts or transactions are ever sent to external AI APIs or cloud servers.</li>
+        <li><strong>Share Sheet Receipt OCR (ML Kit):</strong> When you explicitly share a UPI receipt image to the app, text recognition is performed locally on your device using Google ML Kit Text Recognition. Shared receipt images are never uploaded to any developer server.</li>
+        <li><strong>Optional Google Drive Backup:</strong> If you choose to connect your Google Account, backups are stored privately in your own Google Drive app folder. You can disconnect or delete backups at any time.</li>
+        <li><strong>Optional Gmail Read-Only Sync (Personal Builds):</strong> When enabled by you via Google Sign-In, the app searches locally for transaction alert emails to import entries without leaving your device. No email data is forwarded to any third party.</li>
+        <li><strong>Optional Notification Listener:</strong> When manually granted in Android Settings, the app reads incoming bank/UPI alert notifications locally to log expenses and match upcoming bills. You can disable this anytime.</li>
+        <li><strong>Biometric App Lock:</strong> Uses Android's native BiometricPrompt / Keychain API locally. Biometric data is handled solely by Android OS and is never accessible to the app.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="permissions">
+      <h2>4. Android Permissions Breakdown</h2>
+      <p>Financial Tracker requests only the minimal permissions needed for features you choose to use:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Permission / Capability</th>
+            <th>Status</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Notification Access</strong><br /><code>BIND_NOTIFICATION_LISTENER_SERVICE</code></td>
+            <td><span class="status opt">Optional</span></td>
+            <td>Reads incoming bank/UPI notifications locally on-device to auto-log transactions when enabled by the user.</td>
+          </tr>
+          <tr>
+            <td><strong>Internet Access</strong><br /><code>INTERNET</code></td>
+            <td><span class="status opt">Limited</span></td>
+            <td>Used strictly for optional Google Drive backup/restore and optional Gmail OAuth sync. Core app works 100% offline.</td>
+          </tr>
+          <tr>
+            <td><strong>Post Notifications</strong><br /><code>POST_NOTIFICATIONS</code></td>
+            <td><span class="status opt">Optional</span></td>
+            <td>Delivers local bill reminders, budget threshold alerts, auto-capture confirmations, and spend summaries.</td>
+          </tr>
+          <tr>
+            <td><strong>Biometric / Device Lock</strong><br /><code>USE_BIOMETRIC</code></td>
+            <td><span class="status opt">Optional</span></td>
+            <td>Enables local Fingerprint / Face / PIN lock to protect access to the app.</td>
+          </tr>
+          <tr>
+            <td><strong>Vibration</strong><br /><code>VIBRATE</code></td>
+            <td><span class="status opt">Optional</span></td>
+            <td>Provides subtle haptic feedback on key interactions.</td>
+          </tr>
+          <tr>
+            <td><strong>Storage / File Picker</strong><br />(Android System Picker)</td>
+            <td><span class="status act">On Action</span></td>
+            <td>Used only when you pick a CSV/backup file to import or save a PDF/CSV/JSON report locally.</td>
+          </tr>
+          <tr>
+            <td><strong>SMS Permissions</strong><br /><code>READ_SMS</code> / <code>RECEIVE_SMS</code></td>
+            <td><span class="status no">NOT USED</span></td>
+            <td>Explicitly removed and never requested. This app does not read your SMS inbox.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card" id="deletion">
+      <h2>5. Data Control, Export &amp; Deletion</h2>
+      <ul>
+        <li><strong>Full Ownership:</strong> You own 100% of your financial data at all times.</li>
+        <li><strong>Export Anytime:</strong> Download your transactions and analytics as CSV or PDF reports, or save complete local JSON backups.</li>
+        <li><strong>Delete Local Data:</strong> Permanently erase all transactions, categories, goals, lending entries, Net Worth items, and AI memory via <strong>Settings → Reset All Local Data</strong>.</li>
+        <li><strong>AI Memory Control:</strong> Review, edit, delete, or clear individual learned merchant-to-category rules via <strong>Settings → AI Category Memory</strong>.</li>
+        <li><strong>Uninstall:</strong> Uninstalling Financial Tracker immediately removes the local app database from your device. Any backups saved to your personal Google Drive or device Downloads remain under your direct control until you delete them.</li>
+      </ul>
+      <div class="callout">
+        <strong>Children's Privacy:</strong> Financial Tracker is intended for general audiences managing personal finances and does not knowingly collect personal information from children under 13.
+      </div>
+    </section>
+
+    <section class="card" id="contact">
+      <h2>6. Policy Updates &amp; Contact</h2>
+      <p>
+        We may update this Privacy Policy from time to time as new offline features are added. Any updates will be posted directly on this page with a revised "Last updated" date.
+      </p>
+      <p>
+        <strong>App Name:</strong> Financial Tracker (Android — <code>com.financialtracker</code>)<br />
+        <strong>Developer:</strong> Mohit Modi<br />
+        <strong>Repository / Issues:</strong> <a href="https://github.com/mohitmodi240798/financial-tracker-privacy" style="color: var(--primary);">github.com/mohitmodi240798/financial-tracker-privacy</a><br />
+        <strong>Effective Date:</strong> December 27, 2026
+      </p>
+    </section>
+
+    <footer>
+      © 2026 Financial Tracker • 100% Local, Offline-First &amp; Privacy-Focused Personal Finance
+    </footer>
+  </div>
+</body>
+</html>
